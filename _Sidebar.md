@@ -1,6 +1,6 @@
 _**Tools**_
 
-* [Git](Git.md)
+* [Git](Git)
 * [[Vim]]
 * [[Zsh]]
 * [[Tmux]]
