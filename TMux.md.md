@@ -1,1 +1,1 @@
-# TMux Knowledge Base
+# Tmux Knowledge Base
