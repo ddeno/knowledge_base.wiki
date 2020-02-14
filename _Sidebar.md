@@ -1,13 +1,5 @@
-## Git
+_**Tools**_
 
-* This an item
-* This is another item
-* A third item
-
-## VIM
-
-* Something about FIM
-* A plugin I like
-* Another plugin
-* VIMRC settings
+* [Git](Git.md)
+* [Vim](Vim.md)
 
