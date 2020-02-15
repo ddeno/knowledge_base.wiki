@@ -38,7 +38,7 @@
 * [Git Log Part III (_KB034G34_)](KB034G34)
 * [View Deleted Files (_KB035G35_)](KB035G35)
 * [Git Submodule Status Part II (_KB036G36_)](KB036G36)
-* [Git Terminology (_KB037G37_)](KB037G37)
+* [Tilde (~) & Caret (^) (_KB037G37_)](KB037G37)
 * [Git Terminology (_KB038G38_)](KB038G38)
 * [Git Terminology (_KB039G39_)](KB039G39)
 * [Git Terminology (_KB040G40_)](KB040G40)
