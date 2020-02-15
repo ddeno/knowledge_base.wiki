@@ -42,7 +42,7 @@
 * [Why not Subversion? (_KB038G38_)](KB038G38)
 * [Umask Settings (_KB039G39_)](KB039G39)
 * [Git Submodules Part II (_KB040G40_)](KB040G40)
-* [Git Terminology (_KB041G41_)](KB041G41)
+* [Show File Change Dates (_KB041G41_)](KB041G41)
 * [Git Terminology (_KB042G42_)](KB042G42)
 * [Git Terminology (_KB043G43_)](KB043G43)
 * [Git Terminology (_KB044G44_)](KB044G44)
