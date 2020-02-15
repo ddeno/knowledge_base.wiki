@@ -55,4 +55,4 @@
 * [Complete History of a File (_KB051G51_)](KB051G51)
 * [Git Squash via Rebase (_KB052G52_)](KB052G52)
 * [Git Fetch a Stash (_KB053G53_)](KB053G53)
-* [Git Terminology (_KB054G54_)](KB054G54)
+* [Purge Binary Large Files (_KB054G54_)](KB054G54)
