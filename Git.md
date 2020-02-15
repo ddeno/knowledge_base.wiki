@@ -31,7 +31,7 @@
 * [Git Archive (_KB027G27_)](KB027G27)
 * [Git Submodule Status (_KB028G28_)](KB028G28)
 * [Git Commit Undo & Redo (_KB029G29_)](KB029G29)
-* [Git Terminology (_KB030G30_)](KB030G30)
+* [Git Grep (_KB030G30_)](KB030G30)
 * [Git Terminology (_KB031G31_)](KB031G31)
 * [Git Terminology (_KB032G32_)](KB032G32)
 * [Git Terminology (_KB033G33_)](KB033G33)
