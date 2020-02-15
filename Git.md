@@ -45,7 +45,7 @@
 * [Show File Change Dates (_KB041G41_)](KB041G41)
 * [Git Stash Part II (_KB042G42_)](KB042G42)
 * [Git Checkout (_KB043G43_)](KB043G43)
-* [Git Terminology (_KB044G44_)](KB044G44)
+* [Git Ref Log (_KB044G44_)](KB044G44)
 * [Git Terminology (_KB045G45_)](KB045G45)
 * [Git Terminology (_KB046G46_)](KB046G46)
 * [Git Terminology (_KB047G47_)](KB047G47)
