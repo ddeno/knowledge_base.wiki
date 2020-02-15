@@ -40,7 +40,7 @@
 * [Git Submodule Status Part II (_KB036G36_)](KB036G36)
 * [Tilde (~) & Caret (^) (_KB037G37_)](KB037G37)
 * [Why not Subversion? (_KB038G38_)](KB038G38)
-* [Git Terminology (_KB039G39_)](KB039G39)
+* [Umask Settings (_KB039G39_)](KB039G39)
 * [Git Terminology (_KB040G40_)](KB040G40)
 * [Git Terminology (_KB041G41_)](KB041G41)
 * [Git Terminology (_KB042G42_)](KB042G42)
