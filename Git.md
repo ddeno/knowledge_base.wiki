@@ -47,7 +47,7 @@
 * [Git Checkout (_KB043G43_)](KB043G43)
 * [Git Reflog (_KB044G44_)](KB044G44)
 * [Git Submodule Foreach (_KB045G45_)](KB045G45)
-* [Git Terminology (_KB046G46_)](KB046G46)
+* [Git Revert(_KB046G46_)](KB046G46)
 * [Git Terminology (_KB047G47_)](KB047G47)
 * [Git Terminology (_KB048G48_)](KB048G48)
 * [Git Terminology (_KB049G49_)](KB049G49)
