@@ -25,7 +25,7 @@
 * [Git Blame (_KB021G21_)](KB021G21)
 * [Git Log - Filter by Author (_KB022G22_)](KB022G22)
 * [Upstream vs. Downstream (_KB023G23_)](KB023G23)
-* [Git Cherry-Pick (_KB024G24_)](KB024G24)
+* [Git Fetch vs. Merge vs. Pull (_KB024G24_)](KB024G24)
 * [Git Terminology (_KB025G25_)](KB025G25)
 * [Git Terminology (_KB026G26_)](KB026G26)
 * [Git Terminology (_KB027G27_)](KB027G27)
