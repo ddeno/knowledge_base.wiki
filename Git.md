@@ -52,7 +52,7 @@
 * [Git Bisect (_KB048G48_)](KB048G48)
 * [Git Clone - Shallow (_KB049G49_)](KB049G49)
 * [Git Over NFS (_KB050G50_)](KB050G50)
-* [Git Terminology (_KB051G51_)](KB051G51)
+* [Complete History of a File (_KB051G51_)](KB051G51)
 * [Git Terminology (_KB052G52_)](KB052G52)
 * [Git Terminology (_KB053G53_)](KB053G53)
 * [Git Terminology (_KB054G54_)](KB054G54)
