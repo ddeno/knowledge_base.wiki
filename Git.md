@@ -1,6 +1,12 @@
 # Git Knowledge Base
 
+[My Setup](Git_setup)
+
 ## Tips, Tricks & Lessons
+
+### Videos
+
+### Articles
 
 * [Git Terminology (_KB001G01_)](KB001G01)
 * [The Index (_KB002G02_)](KB002G02)
