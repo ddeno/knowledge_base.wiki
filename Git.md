@@ -6,6 +6,9 @@
 
 ### Videos
 
+* [Dan Gitschooldude YouTube Channel](https://www.youtube.com/channel/UCshmCws1MijkZLMkPmOmzbQ)
+* [Git For Ages 4 & Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
+
 ### Articles
 
 * [Git Terminology (_KB001G01_)](KB001G01)
