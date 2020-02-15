@@ -34,7 +34,7 @@
 * [Git Grep (_KB030G30_)](KB030G30)
 * [Git Grep Part II (_KB031G31_)](KB031G31)
 * [Git Stash Part II (_KB032G32_)](KB032G32)
-* [Git Terminology (_KB033G33_)](KB033G33)
+* [Git Remote (_KB033G33_)](KB033G33)
 * [Git Terminology (_KB034G34_)](KB034G34)
 * [Git Terminology (_KB035G35_)](KB035G35)
 * [Git Terminology (_KB036G36_)](KB036G36)
