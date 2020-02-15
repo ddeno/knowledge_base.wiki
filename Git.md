@@ -36,7 +36,7 @@
 * [Git Stash Part II (_KB032G32_)](KB032G32)
 * [Git Remote (_KB033G33_)](KB033G33)
 * [Git Log Part III (_KB034G34_)](KB034G34)
-* [Git Terminology (_KB035G35_)](KB035G35)
+* [View Deleted Files (_KB035G35_)](KB035G35)
 * [Git Terminology (_KB036G36_)](KB036G36)
 * [Git Terminology (_KB037G37_)](KB037G37)
 * [Git Terminology (_KB038G38_)](KB038G38)
