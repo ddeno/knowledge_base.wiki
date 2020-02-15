@@ -49,7 +49,7 @@
 * [Git Submodule Foreach (_KB045G45_)](KB045G45)
 * [Git Revert (_KB046G46_)](KB046G46)
 * [Git Fetch Undo (_KB047G47_)](KB047G47)
-* [Git Terminology (_KB048G48_)](KB048G48)
+* [Git Bisect (_KB048G48_)](KB048G48)
 * [Git Terminology (_KB049G49_)](KB049G49)
 * [Git Terminology (_KB050G50_)](KB050G50)
 * [Git Terminology (_KB051G51_)](KB051G51)
