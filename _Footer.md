@@ -1,1 +1,1 @@
-Documentation gathered by Drake Deno.
+Documentation gathered by Drake Deno. Credit to Dan Jordan, [ddj116](https://github.com/ddj116) & [gitschooldude](https://github.com/gitschooldude), for additional contributions.
